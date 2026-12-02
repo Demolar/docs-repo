@@ -1,6 +1,9 @@
 ---
 title: Create a delivery
 description: Send an event to an endpoint, replay a delivery, and mark it delivered.
+depends_on:
+  - src/routes/deliveries.js
+  - src/store.js
 ---
 
 # Create a delivery
