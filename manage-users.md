@@ -1,6 +1,9 @@
 ---
 title: Manage users
 description: Create, retrieve, and list users in the sample application.
+depends_on:
+  - src/routes/users.js
+  - src/store.js
 ---
 
 # Manage users

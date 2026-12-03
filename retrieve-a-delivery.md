@@ -1,6 +1,9 @@
 ---
 title: Retrieve a delivery
 description: Look up one delivery and read its status, attempt count, and payload.
+depends_on:
+  - src/routes/deliveries.js
+  - src/store.js
 ---
 
 # Retrieve a delivery
