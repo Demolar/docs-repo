@@ -10,7 +10,7 @@ depends_on:
 
 The user routes live in `src/routes/users.js`.
 
-Call `createUser({ email, name, role })` to add a user. The `email` and `name` fields are required. The `role` field is optional and defaults to `member`.
+Call `createUser({ email, name, role, status })` to add a user. The `email` and `name` fields are required. The `role` field is optional and defaults to `member`. The `status` field is optional and defaults to `active`.
 
 ```js
 import { createUser } from './src/routes/users.js';
